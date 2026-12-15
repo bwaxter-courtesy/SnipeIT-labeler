@@ -1,0 +1,6 @@
+# Secrets
+.env
+
+# Generated at runtime
+*.log
+last_label.zpl
